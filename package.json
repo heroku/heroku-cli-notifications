@@ -38,10 +38,5 @@
     "test:coverage": "vitest run --coverage --coverage.reporter=text-summary --coverage.reporter=lcovonly",
     "prepare": "npm run build"
   },
-  "types": "lib/index.d.ts",
-  "overrides": {
-    "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.10"
-    }
-  }
+  "types": "lib/index.d.ts"
 }
